@@ -1,0 +1,29 @@
+{
+  "author": "Krrish (https://github.com/codewithkrrish)",
+  "description": "Pluck any HTML or ARIA table off a web page into clean CSV, JSON, Markdown or SQL \u2014 bookmarklet and userscript, no build step, no dependencies at runtime.",
+  "devDependencies": {
+    "jsdom": "^25.0.0"
+  },
+  "keywords": [
+    "bookmarklet",
+    "userscript",
+    "table",
+    "csv",
+    "json",
+    "markdown",
+    "sql",
+    "scraping"
+  ],
+  "license": "MIT",
+  "main": "src/extract.js",
+  "name": "tablepluck",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codewithkrrish/tablepluck.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "version": "1.0.0"
+}
